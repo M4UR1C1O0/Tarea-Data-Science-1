@@ -57,7 +57,3 @@ promedio_bajo = min(prom["promedio"] for prom in promedios)
 print(promedios)
 print (promedio_bajo)
 print(promedio_alto)
-print("hola mundo")
-Print("hola mundo")
-
-print("HOLA MUNDO")
