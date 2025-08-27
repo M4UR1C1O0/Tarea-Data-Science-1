@@ -43,11 +43,20 @@ estudiantes = [
     {"nombre": "Patricia", "notas": [4.6, 4.7, 4.8]}
 ]
 
-promedios = []
-Notas = []
+Notas_totales = [] 
+Notas_aprobados = []
 
+# Función para guardar notas en una lista
 for estudiante in estudiantes:
-    notas = estudiante ["notas"]
-    promedio = round(sum(notas)/len(notas),1)
-    promedios.append({"nombre": nombre, "promedio": promedio})
+    Notas = estudiante["notas"]
+    Notas_totales.extend(Notas)  
+
+# Función para aprobados sobre 4.0
+for nota in Notas_totales:
+    if nota >= 4.0:
+        aprobados = Notas_totales.count(nota)
+
+#print(Notas_totales)
+print(f"Cantidad de notas sobre 4.0: {aprobados}")
+
 
