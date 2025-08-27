@@ -1,4 +1,3 @@
-
 estudiantes = [
     {"nombre": "Luis", "notas": [3.5, 4.0, 2.8]},
     {"nombre": "Ana", "notas": [4.5, 3.9, 4.1]},
@@ -50,10 +49,10 @@ for estudiante in estudiantes:
     promedio = round(sum(notas)/len(notas),1)
     promedios.append({"nombre": nombre, "promedio": promedio})
 
-    
-promedio_bajo = min(prom["promedio"] for prom in promedios)
 
+promedio_bajo = min(promedios, key=lambda p: p["promedio"]) #lambda indica con que usar max para comparar
+promedio_alto = max(promedios, key=lambda p: p["promedio"])
 
 print(promedios)
-print (promedio_bajo)
+print(promedio_bajo)
 print(promedio_alto)
