@@ -1,5 +1,3 @@
-Héctor Cifuentes M. - hector.cifuentesm@utem.cl
-
 Desafío:
 
 1. Calcula el promedio de notas de cada estudiante y determina quién tiene el promedio más alto y más bajo.
